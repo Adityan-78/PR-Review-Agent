@@ -1,0 +1,12 @@
+requests
+fastapi
+uvicorn
+pydantic
+python-dotenv
+rich
+flake8
+bandit
+pyyaml
+python-multipart
+google-generativeai
+itsdangerous
